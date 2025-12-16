@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/FoxlinShell/">
+    <file alias="assets/wallpapers/wallpaper.jpg">/home/sciaschi/dev/qt/FoxlinShell/assets/wallpapers/wallpaper.jpg</file>
+  </qresource>
+</RCC>
+

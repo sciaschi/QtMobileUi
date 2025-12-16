@@ -1,0 +1,11 @@
+module FoxlinShell
+typeinfo appFoxlinShell.qmltypes
+prefer :/qt/qml/FoxlinShell/
+Main 254.0 Main.qml
+LockScreen 254.0 LockScreen.qml
+HomeScreen 254.0 HomeScreen.qml
+AppDrawer 254.0 AppDrawer.qml
+AppTile 254.0 AppTile.qml
+AppGrid 254.0 AppGrid.qml
+depends QtQuick
+

@@ -1,0 +1,12 @@
+--resource
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-MinSizeRel/.qt/rcc/qmake_FoxlinShell.qrc
+--resource
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-MinSizeRel/.qt/rcc/appFoxlinShell_raw_qml_0.qrc
+--resource
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-MinSizeRel/.qt/rcc/appFoxlinShell_raw_res_0.qrc
+/qt/qml/FoxlinShell/Main.qml
+/qt/qml/FoxlinShell/LockScreen.qml
+/qt/qml/FoxlinShell/HomeScreen.qml
+/qt/qml/FoxlinShell/AppDrawer.qml
+/qt/qml/FoxlinShell/AppTile.qml
+/qt/qml/FoxlinShell/AppGrid.qml

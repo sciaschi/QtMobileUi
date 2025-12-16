@@ -1,0 +1,15 @@
+-rootPath
+/home/sciaschi/dev/qt/FoxlinShell
+-cmake-output
+-output-file
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-MinSizeRel/.qt/qml_imports/appFoxlinShell_conf.cmake
+-importPath
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-MinSizeRel/FoxlinShell
+-importPath
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-MinSizeRel
+-importPath
+/usr/lib/qt6/qml
+-qrcFiles
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-MinSizeRel/.qt/rcc/qmake_FoxlinShell.qrc
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-MinSizeRel/.qt/rcc/appFoxlinShell_raw_qml_0.qrc
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-MinSizeRel/.qt/rcc/appFoxlinShell_raw_res_0.qrc

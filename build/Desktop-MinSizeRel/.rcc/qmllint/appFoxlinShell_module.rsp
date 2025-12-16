@@ -1,0 +1,12 @@
+-I
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-MinSizeRel
+-I
+/usr/lib/qt6/qml
+--resource
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-MinSizeRel/.qt/rcc/qmake_FoxlinShell.qrc
+--resource
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-MinSizeRel/.qt/rcc/appFoxlinShell_raw_qml_0.qrc
+--resource
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-MinSizeRel/.qt/rcc/appFoxlinShell_raw_res_0.qrc
+--module
+FoxlinShell

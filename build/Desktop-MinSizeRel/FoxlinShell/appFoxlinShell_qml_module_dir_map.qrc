@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/FoxlinShell">/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-MinSizeRel/FoxlinShell</file>
+
+  </qresource>
+</RCC>

@@ -1,0 +1,11 @@
+<RCC>
+  <qresource prefix="/qt/qml/FoxlinShell/">
+    <file alias="Main.qml">/home/sciaschi/dev/qt/FoxlinShell/Main.qml</file>
+    <file alias="LockScreen.qml">/home/sciaschi/dev/qt/FoxlinShell/LockScreen.qml</file>
+    <file alias="HomeScreen.qml">/home/sciaschi/dev/qt/FoxlinShell/HomeScreen.qml</file>
+    <file alias="AppDrawer.qml">/home/sciaschi/dev/qt/FoxlinShell/AppDrawer.qml</file>
+    <file alias="AppTile.qml">/home/sciaschi/dev/qt/FoxlinShell/AppTile.qml</file>
+    <file alias="AppGrid.qml">/home/sciaschi/dev/qt/FoxlinShell/AppGrid.qml</file>
+  </qresource>
+</RCC>
+

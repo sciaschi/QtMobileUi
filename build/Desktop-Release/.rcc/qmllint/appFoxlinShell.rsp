@@ -1,0 +1,17 @@
+--bare
+-I
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-Release
+-I
+/usr/lib/qt6/qml
+--resource
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-Release/.qt/rcc/qmake_FoxlinShell.qrc
+--resource
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-Release/.qt/rcc/appFoxlinShell_raw_qml_0.qrc
+--resource
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-Release/.qt/rcc/appFoxlinShell_raw_res_0.qrc
+/home/sciaschi/dev/qt/FoxlinShell/Main.qml
+/home/sciaschi/dev/qt/FoxlinShell/LockScreen.qml
+/home/sciaschi/dev/qt/FoxlinShell/HomeScreen.qml
+/home/sciaschi/dev/qt/FoxlinShell/AppDrawer.qml
+/home/sciaschi/dev/qt/FoxlinShell/AppTile.qml
+/home/sciaschi/dev/qt/FoxlinShell/AppGrid.qml

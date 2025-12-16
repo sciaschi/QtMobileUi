@@ -1,0 +1,12 @@
+--2025-12-15 12:42:31--  https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80
+Loaded CA certificate '/etc/ssl/certs/ca-certificates.crt'
+Resolving images.unsplash.com (images.unsplash.com)... 146.75.38.208, 2a04:4e42:78::720
+Connecting to images.unsplash.com (images.unsplash.com)|146.75.38.208|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 2694647 (2.6M) [image/jpeg]
+Saving to: ‘photo-1519681393784-d120267933ba?q=80’
+
+               photo-15196813   0%[                                                  ]       0  --.-KB/s                             photo-151968139  13%[=====>                                            ] 366.40K  1.73MB/s                            photo-1519681393  32%[===============>                                  ] 862.40K  2.04MB/s                           photo-15196813937  52%[=========================>                        ]   1.34M  2.17MB/s                          photo-151968139378  72%[===================================>              ]   1.87M  2.27MB/s                         photo-1519681393784  95%[==============================================>   ]   2.45M  2.39MB/s               photo-1519681393784-d12026793 100%[=================================================>]   2.57M  2.42MB/s    in 1.1s    
+
+2025-12-15 12:42:32 (2.42 MB/s) - ‘photo-1519681393784-d120267933ba?q=80’ saved [2694647/2694647]
+

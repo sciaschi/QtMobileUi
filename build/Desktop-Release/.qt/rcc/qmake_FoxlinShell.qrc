@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/FoxlinShell">
+    <file alias="qmldir">/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-Release/FoxlinShell/qmldir</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,15 @@
+-rootPath
+/home/sciaschi/dev/qt/FoxlinShell
+-cmake-output
+-output-file
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-Debug/.qt/qml_imports/appFoxlinShell_build.cmake
+-importPath
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-Debug/FoxlinShell
+-importPath
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-Debug
+-importPath
+/usr/lib/qt6/qml
+-qrcFiles
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-Debug/.qt/rcc/qmake_FoxlinShell.qrc
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-Debug/.qt/rcc/appFoxlinShell_raw_qml_0.qrc
+/home/sciaschi/dev/qt/FoxlinShell/build/Desktop-Debug/.qt/rcc/appFoxlinShell_raw_res_0.qrc
